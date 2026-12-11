@@ -1,0 +1,13 @@
+# https://gaspar-ctd.github.io/robots.txt
+
+User-agent: *
+Allow: /
+
+# Rastreo explícito para Google
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://gaspar-ctd.github.io/sitemap.xml
